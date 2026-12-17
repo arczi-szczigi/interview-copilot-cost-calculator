@@ -1,0 +1,31 @@
+{
+  "checked": "2026-12-17",
+  "note": "Prices read on each tool's official pricing page. Month-to-month options only (no yearly prepay). hours: \"Infinity\" = unlimited.",
+  "tools": [
+    { "name": "Hinty Voice Assistant", "pricing": "https://www.hinty.eu/assistant/pricing", "options": [
+      { "label": "Interview Pass (2 h, one-time)", "price": 9.99, "hours": 2, "stackable": true },
+      { "label": "Standard (3 h/month)", "price": 9.99, "hours": 3 },
+      { "label": "Premium (10 h/month)", "price": 19.99, "hours": 10 },
+      { "label": "Super (30 h/month)", "price": 39.99, "hours": 30 } ] },
+    { "name": "InterviewPlan", "pricing": "https://interviewplan.ai/pricing", "options": [
+      { "label": "$7 per hour, no subscription", "price": 7, "hours": 1, "stackable": true } ] },
+    { "name": "AceRound AI", "pricing": "https://aceround.app", "options": [
+      { "label": "Starter Pack (60 min)", "price": 9.9, "hours": 1, "stackable": true } ] },
+    { "name": "Interview Copilot", "pricing": "https://interviewcopilot.io/pricing/", "options": [
+      { "label": "Light (5 h)", "price": 14.99, "hours": 5 },
+      { "label": "Basic (10 h)", "price": 19.99, "hours": 10 },
+      { "label": "Intensive (20 h)", "price": 29.99, "hours": 20 } ] },
+    { "name": "Cluely", "pricing": "https://cluely.com/pricing", "options": [
+      { "label": "Pro (holiday sale, regular $66.99)", "price": 39.99, "hours": "Infinity" } ] },
+    { "name": "Verve AI", "pricing": "https://www.vervecopilot.com/pricing", "options": [
+      { "label": "Standard (5 x 60 min)", "price": 44.99, "hours": 5 },
+      { "label": "Pro (unlimited)", "price": 84.99, "hours": "Infinity" } ] },
+    { "name": "LockedIn AI", "pricing": "https://www.lockedinai.com/pricing", "options": [
+      { "label": "Credits (400 min)", "price": 69.99, "hours": 6.667 },
+      { "label": "Unlimited", "price": 139.99, "hours": "Infinity" } ] },
+    { "name": "Sensei AI", "pricing": "https://senseicopilot.com/", "options": [
+      { "label": "Pro (monthly)", "price": 89, "hours": "Infinity" } ] },
+    { "name": "Final Round AI", "pricing": "https://www.finalroundai.com/subscription", "options": [
+      { "label": "Pro (monthly)", "price": 150, "hours": "Infinity" } ] }
+  ]
+}
